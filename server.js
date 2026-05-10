@@ -80,6 +80,15 @@ app.get("/", (req, res) => {
   });
 });
 
+//atividade
+app.get("/status", (req, res) => {
+  res.json({
+    servidor: "online",
+    versao: "1.1.0",
+    frontend: "conectado"
+  });
+});
+
 app.listen(PORT, () => {
   console.log(`Backend rodando na porta ${PORT}`);
   console.log(`CORS habilitado para: ${corsOptions.origin}`);
